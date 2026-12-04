@@ -12,6 +12,7 @@ Katalogi są podzielone na poszczególne zestawy zadań realizowane w trakcie se
 - **Zestaw_5/** - Importowanie i tworzenie własnych modułów, pakiety, wybrane moduły biblioteki standardowej (m.in. math, os, sys) oraz testy jednostkowe z wykorzystaniem modułu unittest (zadanie 5.2).
 - **Zestaw_6/** - Programowanie zorientowane obiektowo, tworzenie klas, metody, metody specjalne (przeciążanie operatorów) oraz dziedziczenie (zadania 6.2 i 6.3).
 - **Zestaw_7/** - Obsługa wyjątków (podstawy, wyjątki jako klasy), iteratory, funkcja iter(), moduł itertools oraz menedżery kontekstu (zadania 7.3 i 7.6).
+- **Zestaw_8/** - Dekoratory (@property, @dataclass), metody statyczne i metody klasy, moduł pytest, metaklasy i ABCs, zmienne prywatne w klasach oraz podpowiedzi typów (zadanie 8.1).
 
 ## Środowisko pracy
 - **Język:** Python 3.14.4
