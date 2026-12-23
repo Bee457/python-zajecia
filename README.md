@@ -14,6 +14,7 @@ Katalogi są podzielone na poszczególne zestawy zadań realizowane w trakcie se
 - **Zestaw_7/** - Obsługa wyjątków (podstawy, wyjątki jako klasy), iteratory, funkcja iter(), moduł itertools oraz menedżery kontekstu (zadania 7.3 i 7.6).
 - **Zestaw_8/** - Dekoratory (@property, @dataclass), metody statyczne i metody klasy, moduł pytest, metaklasy i ABCs, zmienne prywatne w klasach oraz podpowiedzi typów (zadanie 8.1).
 - **Zestaw_9/** - Biblioteka pygame, pętla gry, rysowanie kształtów (draw), obsługa klawiatury i myszy (key, mouse), czcionki (font), obiekty Sprite i grupy (sprite) oraz podejście obiektowe w pygame (zadanie 9.1).
+- **Zestaw_10/** - Biblioteka tkinter, widżety (Label, Button, Entry, Text, Frame), menedżer geometrii grid, obsługa zdarzeń (bind, command), okna Toplevel oraz podejście obiektowe w tkinter (zadanie 10.1).
 
 ## Środowisko pracy
 - **Język:** Python 3.14.4
